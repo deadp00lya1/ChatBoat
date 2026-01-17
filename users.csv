@@ -1,0 +1,4 @@
+username,password,full_name,email,Department
+salesadmin,password123,Mane Ganesh,ganesh.mane1@volkswagen.co.in,Sales
+itadmin,password123,Katkar Vaibhav,vaibhav.katkar@volkswagen.co.in,IT
+marketingadmin,password123,Hashit Bhat,harshit.bhat@volkswagen.co.in,Marketing
