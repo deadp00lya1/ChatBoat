@@ -4,9 +4,9 @@ from openai import OpenAI
 import plotly.graph_objects as go
 
 def get_token() -> str:
-    client_id = "idp-99629305-eb32-4450-af6d-0762ac02ca2b-llmaas-app"
-    client_secret = "cidps_lWOI5rXq9WyH8NuMidjiNDKByVT4Vd2zehop7CxYcaVfXYwE4qbB1HYBfo"
-    url = "https://idp.cloud.vwgroup.com/auth/realms/kums-mfa/protocol/openid-connect/token"
+    client_id = "enter-client-Id"
+    client_secret = "enter-client-secretes"
+    url = "enter-authentication url-oidc"
 
     response = httpx.post(
         url,
@@ -27,7 +27,7 @@ def init_llmaas():
 
     client = OpenAI(
         api_key=token,
-        base_url="https://llmapi.ai.vwgroup.com",
+        base_url="enter-base-url-of-llm-model",
         default_headers=headers,
     )
     return client
